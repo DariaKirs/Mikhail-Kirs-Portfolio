@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Personal Brand Content by Mikhail Kirs, a London, Ontario video content creator. Explore a municipal campaign case study spanning filming, editing and short-form visual storytelling.">
+  <meta name="description" content="Personal Brand Content by Mikhail Kirs, a London, Ontario video content creator. Explore an ongoing creative collaboration spanning filming, editing and visual storytelling.">
   <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
   <meta name="author" content="Mikhail Kirs">
   <meta name="theme-color" content="#f7f1e8">
   <link rel="canonical" href="https://www.mikhailkirs.com/personal-brand.html">
   <meta property="og:site_name" content="Mikhail Kirs Portfolio">
   <meta property="og:title" content="Personal Brand Content - Mikhail Kirs">
-  <meta property="og:description" content="Personal Brand Content and a London, Ontario municipal campaign video case study by Mikhail Kirs.">
+  <meta property="og:description" content="Personal Brand Content and an ongoing creative collaboration with Mustafa Zebuun in London, Ontario.">
   <meta property="og:type" content="article">
   <meta property="og:locale" content="en_CA">
   <meta property="og:url" content="https://www.mikhailkirs.com/personal-brand.html">
@@ -18,7 +18,7 @@
   <meta property="og:image:alt" content="Personal brand portrait from Mikhail Kirs's portfolio">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Personal Brand Content - Mikhail Kirs">
-  <meta name="twitter:description" content="Personal Brand Content and a London, Ontario municipal campaign video case study by Mikhail Kirs.">
+  <meta name="twitter:description" content="Personal Brand Content and an ongoing creative collaboration with Mustafa Zebuun in London, Ontario.">
   <meta name="twitter:image" content="https://www.mikhailkirs.com/assets/images/personal-brand-main.webp">
   <meta name="twitter:image:alt" content="Personal brand portrait from Mikhail Kirs's portfolio">
   <title>Personal Brand Content - Mikhail Kirs</title>
@@ -28,7 +28,7 @@
     "@type": "CreativeWork",
     "@id": "https://www.mikhailkirs.com/personal-brand.html#work",
     "name": "Personal Brand Content",
-    "description": "Personal Brand Content by Mikhail Kirs, including a 2026 London, Ontario municipal campaign video case study focused on filming, editing and short-form storytelling.",
+    "description": "Personal Brand Content by Mikhail Kirs, including an ongoing creative collaboration that began during London’s 2026 municipal election campaign.",
     "url": "https://www.mikhailkirs.com/personal-brand.html",
     "image": "https://www.mikhailkirs.com/assets/images/personal-brand-main.webp",
     "inLanguage": "en",
@@ -651,6 +651,75 @@
         font-size: 15px;
       }
     }
+  
+    /* December portfolio: compact three-column selected-video layout. */
+    html body.personal-brand-page .pb-dec-selected .pb-fixed-videos {
+      display: grid !important; grid-template-columns: repeat(3,minmax(0,1fr)) !important; gap: 12px !important;
+    }
+    html body.personal-brand-page .pb-dec-selected .pb-dec-video {
+      display: flex !important; flex-direction: column !important; min-height: 0 !important; min-width: 0 !important;
+      padding: 15px 16px !important; gap: 5px !important;
+    }
+    html body.personal-brand-page .pb-dec-video h3 { font-size: 1.03rem !important; line-height: 1.15 !important; }
+    html body.personal-brand-page .pb-dec-video p { margin: 0 !important; font-size: .84rem !important; line-height: 1.35 !important; }
+    html body.personal-brand-page .pb-dec-video .pb-dec-credit { font-size: .73rem !important; font-weight: 750 !important; color: var(--text) !important; }
+    .pb-dec-video-bottom { display: flex; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; gap: 6px 10px; margin-top: auto; padding-top: 6px; }
+    .pb-dec-video-metric { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+    .pb-dec-video-metric strong { color: var(--purple); font-size: 1.65rem; line-height: 1; letter-spacing: -.045em; }
+    .pb-dec-video:nth-child(2) .pb-dec-video-metric strong { color: var(--coral); }
+    .pb-dec-video:nth-child(3) .pb-dec-video-metric strong { color: var(--green); }
+    .pb-dec-video:nth-child(4) .pb-dec-video-metric strong { color: var(--blue); }
+    .pb-dec-video:nth-child(5) h3 { color: var(--purple); }
+    .pb-dec-video:nth-child(6) h3, .pb-dec-video:nth-child(6) .pb-dec-video-metric strong { color: var(--coral); }
+    .pb-dec-video-metric span { color: var(--text); font-size: .63rem; font-weight: 800; text-transform: uppercase; letter-spacing: .035em; }
+    .pb-dec-video-metric small { color: var(--muted); font-size: .68rem; line-height: 1.3; }
+    html body.personal-brand-page .pb-dec-selected .pb-dec-video .watch-cta {
+      margin: 0 !important; padding: 7px 11px !important; min-height: 32px !important; min-width: 84px !important;
+      height: auto !important; border-radius: 999px !important; gap: 5px !important; font-size: .71rem !important; line-height: 1.15 !important;
+      box-shadow: 0 4px 0 rgba(193,53,132,.14) !important; align-self: flex-end !important;
+    }
+    html body.personal-brand-page .pb-dec-selected .pb-dec-video .pb-dec-watch-disabled {
+      background: #DCD7D0 !important; border: 0 !important; color: #6B6560 !important; box-shadow: none !important;
+      cursor: default !important; opacity: 1 !important; transform: none !important; filter: none !important;
+    }
+    .pb-dec-video-note { color: rgba(255,253,249,.83); font-size: .73rem; line-height: 1.35; margin: 9px 0 0; }
+    @media (max-width: 1050px) { html body.personal-brand-page .pb-dec-selected .pb-fixed-videos { grid-template-columns: repeat(2,minmax(0,1fr)) !important; } }
+    @media (max-width: 760px) { html body.personal-brand-page .pb-dec-selected .pb-fixed-videos { grid-template-columns: 1fr !important; } }
+  
+    /* Keep metric text in HTML, overriding the legacy hard-coded "seven". */
+    html body.personal-brand-page .pb-fixed-campaign-shell .pb-fixed-metric:first-child strong::after { content: none !important; display: none !important; }
+    html body.personal-brand-page .pb-fixed-campaign-shell .pb-fixed-metric:first-child strong { font-size: clamp(2rem, 2.65vw, 2.8rem) !important; }
+    @media (max-width: 760px) {
+      html body.personal-brand-page .pb-fixed-campaign-shell .pb-fixed-metric:first-child strong { font-size: clamp(1.28rem, 5.2vw, 1.7rem) !important; }
+    }
+  
+    /* Align the campaign introduction and metrics at a shared top edge. */
+    @media (min-width: 1051px) {
+      html body.personal-brand-page .pb-fixed-campaign-shell .pb-fixed-campaign {
+        align-items: start !important;
+      }
+      html body.personal-brand-page .pb-fixed-campaign-shell .pb-fixed-campaign-copy {
+        align-self: start !important; margin-top: 0 !important; padding-top: 0 !important;
+        container-type: inline-size;
+      }
+      html body.personal-brand-page .pb-fixed-campaign-shell .pb-fixed-metrics {
+        align-self: start !important; margin-top: 0 !important;
+      }
+      html body.personal-brand-page .pb-fixed-campaign-shell .pb-fixed-campaign-copy .pb-fixed-campaign-label {
+        margin: 0 0 8px !important; padding: 0 !important; transform: none !important;
+        font-size: clamp(.60rem, 2.6cqi, .80rem) !important;
+        letter-spacing: .075em !important; line-height: 1.2 !important;
+        white-space: nowrap !important; max-width: none !important;
+      }
+    }
+  
+    /* Redistribute the vertical whitespace without moving the selected videos. */
+    @media (min-width: 1051px) {
+      html body.personal-brand-page .pb-fixed-campaign-shell .pb-fixed-campaign {
+        position: relative;
+        top: 24px;
+      }
+    }
   </style>
 </head>
 <body class="personal-brand-page">
@@ -732,10 +801,10 @@
       <section class="pb-fixed-campaign-shell" aria-labelledby="campaign-title">
         <div class="pb-fixed-campaign">
           <div class="pb-fixed-campaign-copy">
-            <p class="pb-fixed-campaign-label">2026 Municipal Campaign · London, Ontario</p>
-            <h2 id="campaign-title">Mustafa Zebuun for Mayor</h2>
-            <p>In London’s 2026 municipal election, I joined the Mustafa Zebuun for Mayor campaign at an early stage.</p>
-            <p>My work focuses on filming, editing, and turning campaign topics into clear visual stories for social media.</p>
+            <p class="pb-fixed-campaign-label">Personal Brand · London, Ontario · July 2026 to present</p>
+            <h2 id="campaign-title">Mustafa Zebuun</h2>
+            <p>Our collaboration began in July 2026 during London’s municipal election campaign and has continued beyond the election.</p>
+            <p>We continue to work together, turning ideas, local issues, community stories and business initiatives into visual content for social media.</p>
             <div class="pb-fixed-press">
               <p class="pb-fixed-press-label">IN THE PRESS</p>
               <p class="pb-fixed-press-meta">CBC Arts “London is liminal” August 24, 2026</p>
@@ -743,50 +812,111 @@
             </div>
           </div>
 
-          <div class="pb-fixed-metrics" aria-label="Campaign results">
+          <div class="pb-fixed-metrics" aria-label="Collaboration results">
             <div class="pb-fixed-metric">
-              <strong>7</strong>
-              <span>campaign videos</span>
+              <strong>11+</strong>
+              <span>Video projects</span>
             </div>
             <div class="pb-fixed-metric">
-              <strong>291.1K+</strong>
-              <span>combined views</span>
+              <strong>780K+</strong>
+              <span>Documented video views</span>
             </div>
             <div class="pb-fixed-metric">
-              <strong>~400 → 1,583</strong>
-              <span>followers during my involvement</span>
+              <strong>420 → 3,640</strong>
+              <span>Instagram followers during our collaboration</span>
             </div>
-            <p class="pb-fixed-metrics-note">Metrics as of August 21, 2026.</p>
+            <p class="pb-fixed-metrics-note">Approximate Instagram and TikTok video views from public snapshots. Metrics recorded through December 11, 2026.</p>
           </div>
         </div>
 
-        <div class="pb-fixed-selected">
+        <div class="pb-fixed-selected pb-dec-selected">
           <h2 class="pb-fixed-selected-title">Selected videos</h2>
           <div class="pb-fixed-videos">
-            <article class="pb-fixed-video">
+            <article class="pb-fixed-video pb-dec-video">
               <h3>Downtown Vacancies</h3>
-              <p>Vacant commercial spaces, downtown renewal, and putting underused properties back into local circulation.</p>
-              <a class="watch-cta watch-instagram" href="https://www.instagram.com/p/Da0gmFlxtAY/" target="_blank" rel="noopener noreferrer">WATCH</a>
+              <p>Vacant commercial spaces and the revitalization of downtown London.</p>
+              <p class="pb-dec-credit">Filmed &amp; edited by Mikhail Kirs</p>
+              <div class="pb-dec-video-bottom">
+                <div class="pb-dec-video-metric">
+                  <strong>145.2K</strong>
+                  <span>Combined views</span>
+                  <small>Instagram 99.6K · TikTok 45.6K</small>
+                </div>
+                <button class="watch-cta pb-dec-watch-disabled" type="button" disabled aria-label="Watch Downtown Vacancies (currently unavailable)">WATCH</button>
+              </div>
             </article>
 
-            <article class="pb-fixed-video">
+            <article class="pb-fixed-video pb-dec-video">
               <h3>Public Transit</h3>
-              <p>Bus frequency, transfers, safer stops, and practical ways to make London’s transit network easier to use. My first video for the campaign.</p>
-              <a class="watch-cta watch-instagram" href="https://www.instagram.com/p/DaY0s2gJnj0/" target="_blank" rel="noopener noreferrer">WATCH</a>
+              <p>Bus frequency, transfers, safer stops and ways to improve London’s transit network.</p>
+              <p class="pb-dec-credit">Filmed by Mikhail Kirs</p>
+              <div class="pb-dec-video-bottom">
+                <div class="pb-dec-video-metric">
+                  <strong>92.5K</strong>
+                  <span>Combined views</span>
+                  <small>Instagram 76.8K · TikTok 15.7K</small>
+                </div>
+                <button class="watch-cta pb-dec-watch-disabled" type="button" disabled aria-label="Watch Public Transit (currently unavailable)">WATCH</button>
+              </div>
             </article>
 
-            <article class="pb-fixed-video">
+            <article class="pb-fixed-video pb-dec-video">
               <h3>Supporting Local Business</h3>
-              <p>A campaign message about supporting local businesses - and the launch of the idea that later became Forest City Spotlight.</p>
-              <a class="watch-cta watch-instagram" href="https://www.instagram.com/p/Da33pq7pqfD/" target="_blank" rel="noopener noreferrer">WATCH</a>
+              <p>The campaign initiative that introduced Forest City Spotlight.</p>
+              <p class="pb-dec-credit">Filmed &amp; edited by Mikhail Kirs</p>
+              <div class="pb-dec-video-bottom">
+                <div class="pb-dec-video-metric">
+                  <strong>38.1K</strong>
+                  <span>Instagram views</span>
+                  
+                </div>
+                <button class="watch-cta pb-dec-watch-disabled" type="button" disabled aria-label="Watch Supporting Local Business (currently unavailable)">WATCH</button>
+              </div>
             </article>
 
-            <article class="pb-fixed-video">
+            <article class="pb-fixed-video pb-dec-video">
               <h3>Homelessness &amp; Housing Stability</h3>
-              <p>A four-minute social video on prevention, shelters, supportive housing, and pathways toward housing stability - a deliberately longer format that still reached a strong audience.</p>
-              <a class="watch-cta watch-instagram" href="https://www.instagram.com/p/Dbe30p5gih1/" target="_blank" rel="noopener noreferrer">WATCH</a>
+              <p>A longer social video exploring prevention, shelters and pathways toward housing stability.</p>
+              <p class="pb-dec-credit">Filmed &amp; edited by Mikhail Kirs</p>
+              <div class="pb-dec-video-bottom">
+                <div class="pb-dec-video-metric">
+                  <strong>75.2K</strong>
+                  <span>Combined views</span>
+                  <small>Instagram 16.3K · TikTok 58.9K</small>
+                </div>
+                <button class="watch-cta pb-dec-watch-disabled" type="button" disabled aria-label="Watch Homelessness &amp; Housing Stability (currently unavailable)">WATCH</button>
+              </div>
+            </article>
+
+            <article class="pb-fixed-video pb-dec-video">
+              <h3>Employment &amp; Job Opportunities</h3>
+              <p>Employment challenges, ghost job listings and the need for a more transparent hiring process.</p>
+              <p class="pb-dec-credit">Filmed &amp; edited by Mikhail Kirs</p>
+              <div class="pb-dec-video-bottom">
+                <div class="pb-dec-video-metric">
+                  <strong>62.2K</strong>
+                  <span>Combined views</span>
+                  <small>Instagram 29.1K · TikTok 33.1K</small>
+                </div>
+                <a class="watch-cta watch-instagram" href="https://www.instagram.com/reel/DcCpKdIg8IP/" target="_blank" rel="noopener noreferrer" aria-label="Watch Employment &amp; Job Opportunities on Instagram"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor" stroke="none"/></svg> WATCH</a>
+              </div>
+            </article>
+
+            <article class="pb-fixed-video pb-dec-video">
+              <h3>Election Eve: Keeping a Promise</h3>
+              <p>A personal campaign story about a promised haircut and planned hair donation.</p>
+              <p class="pb-dec-credit">Filmed by Mikhail Kirs</p>
+              <div class="pb-dec-video-bottom">
+                <div class="pb-dec-video-metric">
+                  <strong>105.2K</strong>
+                  <span>Instagram views</span>
+                  
+                </div>
+                <a class="watch-cta watch-instagram" href="https://www.instagram.com/reel/De7TIFGJHM1/" target="_blank" rel="noopener noreferrer" aria-label="Watch Election Eve: Keeping a Promise on Instagram"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor" stroke="none"/></svg> WATCH</a>
+              </div>
             </article>
           </div>
+          <p class="pb-dec-video-note">Approximate platform views from public snapshots, August to December 2026. Not unique viewers.</p>
         </div>
       </section>
     </div>
