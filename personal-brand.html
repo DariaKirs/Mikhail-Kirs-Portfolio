@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Personal Brand Content by Mikhail Kirs, a London, Ontario video content creator. Explore a municipal campaign case study spanning filming, editing and short-form visual storytelling.">
+  <meta name="description" content="Personal Brand Content by Mikhail Kirs, a London, Ontario video content creator. Explore an ongoing creative collaboration spanning filming, editing and visual storytelling.">
   <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
   <meta name="author" content="Mikhail Kirs">
   <meta name="theme-color" content="#f7f1e8">
   <link rel="canonical" href="https://www.mikhailkirs.com/personal-brand.html">
   <meta property="og:site_name" content="Mikhail Kirs Portfolio">
   <meta property="og:title" content="Personal Brand Content - Mikhail Kirs">
-  <meta property="og:description" content="Personal Brand Content and a London, Ontario municipal campaign video case study by Mikhail Kirs.">
+  <meta property="og:description" content="Personal Brand Content and an ongoing creative collaboration with Mustafa Zebuun in London, Ontario.">
   <meta property="og:type" content="article">
   <meta property="og:locale" content="en_CA">
   <meta property="og:url" content="https://www.mikhailkirs.com/personal-brand.html">
@@ -18,7 +18,7 @@
   <meta property="og:image:alt" content="Personal brand portrait from Mikhail Kirs's portfolio">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Personal Brand Content - Mikhail Kirs">
-  <meta name="twitter:description" content="Personal Brand Content and a London, Ontario municipal campaign video case study by Mikhail Kirs.">
+  <meta name="twitter:description" content="Personal Brand Content and an ongoing creative collaboration with Mustafa Zebuun in London, Ontario.">
   <meta name="twitter:image" content="https://www.mikhailkirs.com/assets/images/personal-brand-main.webp">
   <meta name="twitter:image:alt" content="Personal brand portrait from Mikhail Kirs's portfolio">
   <title>Personal Brand Content - Mikhail Kirs</title>
@@ -28,7 +28,7 @@
     "@type": "CreativeWork",
     "@id": "https://www.mikhailkirs.com/personal-brand.html#work",
     "name": "Personal Brand Content",
-    "description": "Personal Brand Content by Mikhail Kirs, including a 2026 London, Ontario municipal campaign video case study focused on filming, editing and short-form storytelling.",
+    "description": "Personal Brand Content by Mikhail Kirs, including an ongoing creative collaboration that began during London’s 2026 municipal election campaign.",
     "url": "https://www.mikhailkirs.com/personal-brand.html",
     "image": "https://www.mikhailkirs.com/assets/images/personal-brand-main.webp",
     "inLanguage": "en",
@@ -685,6 +685,13 @@
     .pb-dec-video-note { color: rgba(255,253,249,.83); font-size: .73rem; line-height: 1.35; margin: 9px 0 0; }
     @media (max-width: 1050px) { html body.personal-brand-page .pb-dec-selected .pb-fixed-videos { grid-template-columns: repeat(2,minmax(0,1fr)) !important; } }
     @media (max-width: 760px) { html body.personal-brand-page .pb-dec-selected .pb-fixed-videos { grid-template-columns: 1fr !important; } }
+  
+    /* Keep metric text in HTML, overriding the legacy hard-coded "seven". */
+    html body.personal-brand-page .pb-fixed-campaign-shell .pb-fixed-metric:first-child strong::after { content: none !important; display: none !important; }
+    html body.personal-brand-page .pb-fixed-campaign-shell .pb-fixed-metric:first-child strong { font-size: clamp(2rem, 2.65vw, 2.8rem) !important; }
+    @media (max-width: 760px) {
+      html body.personal-brand-page .pb-fixed-campaign-shell .pb-fixed-metric:first-child strong { font-size: clamp(1.28rem, 5.2vw, 1.7rem) !important; }
+    }
   </style>
 </head>
 <body class="personal-brand-page">
@@ -766,10 +773,10 @@
       <section class="pb-fixed-campaign-shell" aria-labelledby="campaign-title">
         <div class="pb-fixed-campaign">
           <div class="pb-fixed-campaign-copy">
-            <p class="pb-fixed-campaign-label">2026 Municipal Campaign · London, Ontario</p>
-            <h2 id="campaign-title">Mustafa Zebuun for Mayor</h2>
-            <p>In London’s 2026 municipal election, I joined the Mustafa Zebuun for Mayor campaign at an early stage.</p>
-            <p>My work focuses on filming, editing, and turning campaign topics into clear visual stories for social media.</p>
+            <p class="pb-fixed-campaign-label">Personal Brand · London, Ontario · July 2026 to present</p>
+            <h2 id="campaign-title">Mustafa Zebuun</h2>
+            <p>Our collaboration began in July 2026 during London’s municipal election campaign and has continued beyond the election.</p>
+            <p>We continue to work together, turning ideas, local issues, community stories and business initiatives into visual content for social media.</p>
             <div class="pb-fixed-press">
               <p class="pb-fixed-press-label">IN THE PRESS</p>
               <p class="pb-fixed-press-meta">CBC Arts “London is liminal” August 24, 2026</p>
@@ -777,20 +784,20 @@
             </div>
           </div>
 
-          <div class="pb-fixed-metrics" aria-label="Campaign results">
+          <div class="pb-fixed-metrics" aria-label="Collaboration results">
             <div class="pb-fixed-metric">
-              <strong>7</strong>
-              <span>campaign videos</span>
+              <strong>11+</strong>
+              <span>Video projects</span>
             </div>
             <div class="pb-fixed-metric">
-              <strong>291.1K+</strong>
-              <span>combined views</span>
+              <strong>780K+</strong>
+              <span>Documented video views</span>
             </div>
             <div class="pb-fixed-metric">
-              <strong>~400 → 1,583</strong>
-              <span>followers during my involvement</span>
+              <strong>420 → 3,640</strong>
+              <span>Instagram followers during our collaboration</span>
             </div>
-            <p class="pb-fixed-metrics-note">Metrics as of August 21, 2026.</p>
+            <p class="pb-fixed-metrics-note">Approximate Instagram and TikTok video views from public snapshots. Metrics recorded through December 11, 2026.</p>
           </div>
         </div>
 
