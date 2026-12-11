@@ -692,6 +692,26 @@
     @media (max-width: 760px) {
       html body.personal-brand-page .pb-fixed-campaign-shell .pb-fixed-metric:first-child strong { font-size: clamp(1.28rem, 5.2vw, 1.7rem) !important; }
     }
+  
+    /* Align the campaign introduction and metrics at a shared top edge. */
+    @media (min-width: 1051px) {
+      html body.personal-brand-page .pb-fixed-campaign-shell .pb-fixed-campaign {
+        align-items: start !important;
+      }
+      html body.personal-brand-page .pb-fixed-campaign-shell .pb-fixed-campaign-copy {
+        align-self: start !important; margin-top: 0 !important; padding-top: 0 !important;
+        container-type: inline-size;
+      }
+      html body.personal-brand-page .pb-fixed-campaign-shell .pb-fixed-metrics {
+        align-self: start !important; margin-top: 0 !important;
+      }
+      html body.personal-brand-page .pb-fixed-campaign-shell .pb-fixed-campaign-copy .pb-fixed-campaign-label {
+        margin: 0 0 8px !important; padding: 0 !important; transform: none !important;
+        font-size: clamp(.60rem, 2.6cqi, .80rem) !important;
+        letter-spacing: .075em !important; line-height: 1.2 !important;
+        white-space: nowrap !important; max-width: none !important;
+      }
+    }
   </style>
 </head>
 <body class="personal-brand-page">
