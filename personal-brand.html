@@ -651,6 +651,40 @@
         font-size: 15px;
       }
     }
+  
+    /* December portfolio: compact three-column selected-video layout. */
+    html body.personal-brand-page .pb-dec-selected .pb-fixed-videos {
+      display: grid !important; grid-template-columns: repeat(3,minmax(0,1fr)) !important; gap: 12px !important;
+    }
+    html body.personal-brand-page .pb-dec-selected .pb-dec-video {
+      display: flex !important; flex-direction: column !important; min-height: 0 !important; min-width: 0 !important;
+      padding: 15px 16px !important; gap: 5px !important;
+    }
+    html body.personal-brand-page .pb-dec-video h3 { font-size: 1.03rem !important; line-height: 1.15 !important; }
+    html body.personal-brand-page .pb-dec-video p { margin: 0 !important; font-size: .84rem !important; line-height: 1.35 !important; }
+    html body.personal-brand-page .pb-dec-video .pb-dec-credit { font-size: .73rem !important; font-weight: 750 !important; color: var(--text) !important; }
+    .pb-dec-video-bottom { display: flex; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; gap: 6px 10px; margin-top: auto; padding-top: 6px; }
+    .pb-dec-video-metric { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+    .pb-dec-video-metric strong { color: var(--purple); font-size: 1.65rem; line-height: 1; letter-spacing: -.045em; }
+    .pb-dec-video:nth-child(2) .pb-dec-video-metric strong { color: var(--coral); }
+    .pb-dec-video:nth-child(3) .pb-dec-video-metric strong { color: var(--green); }
+    .pb-dec-video:nth-child(4) .pb-dec-video-metric strong { color: var(--blue); }
+    .pb-dec-video:nth-child(5) h3 { color: var(--purple); }
+    .pb-dec-video:nth-child(6) h3, .pb-dec-video:nth-child(6) .pb-dec-video-metric strong { color: var(--coral); }
+    .pb-dec-video-metric span { color: var(--text); font-size: .63rem; font-weight: 800; text-transform: uppercase; letter-spacing: .035em; }
+    .pb-dec-video-metric small { color: var(--muted); font-size: .68rem; line-height: 1.3; }
+    html body.personal-brand-page .pb-dec-selected .pb-dec-video .watch-cta {
+      margin: 0 !important; padding: 7px 11px !important; min-height: 32px !important; min-width: 84px !important;
+      height: auto !important; border-radius: 999px !important; gap: 5px !important; font-size: .71rem !important; line-height: 1.15 !important;
+      box-shadow: 0 4px 0 rgba(193,53,132,.14) !important; align-self: flex-end !important;
+    }
+    html body.personal-brand-page .pb-dec-selected .pb-dec-video .pb-dec-watch-disabled {
+      background: #DCD7D0 !important; border: 0 !important; color: #6B6560 !important; box-shadow: none !important;
+      cursor: default !important; opacity: 1 !important; transform: none !important; filter: none !important;
+    }
+    .pb-dec-video-note { color: rgba(255,253,249,.83); font-size: .73rem; line-height: 1.35; margin: 9px 0 0; }
+    @media (max-width: 1050px) { html body.personal-brand-page .pb-dec-selected .pb-fixed-videos { grid-template-columns: repeat(2,minmax(0,1fr)) !important; } }
+    @media (max-width: 760px) { html body.personal-brand-page .pb-dec-selected .pb-fixed-videos { grid-template-columns: 1fr !important; } }
   </style>
 </head>
 <body class="personal-brand-page">
@@ -760,33 +794,94 @@
           </div>
         </div>
 
-        <div class="pb-fixed-selected">
+        <div class="pb-fixed-selected pb-dec-selected">
           <h2 class="pb-fixed-selected-title">Selected videos</h2>
           <div class="pb-fixed-videos">
-            <article class="pb-fixed-video">
+            <article class="pb-fixed-video pb-dec-video">
               <h3>Downtown Vacancies</h3>
-              <p>Vacant commercial spaces, downtown renewal, and putting underused properties back into local circulation.</p>
-              <a class="watch-cta watch-instagram" href="https://www.instagram.com/p/Da0gmFlxtAY/" target="_blank" rel="noopener noreferrer">WATCH</a>
+              <p>Vacant commercial spaces and the revitalization of downtown London.</p>
+              <p class="pb-dec-credit">Filmed &amp; edited by Mikhail Kirs</p>
+              <div class="pb-dec-video-bottom">
+                <div class="pb-dec-video-metric">
+                  <strong>145.2K</strong>
+                  <span>Combined views</span>
+                  <small>Instagram 99.6K · TikTok 45.6K</small>
+                </div>
+                <button class="watch-cta pb-dec-watch-disabled" type="button" disabled aria-label="Watch Downtown Vacancies (currently unavailable)">WATCH</button>
+              </div>
             </article>
 
-            <article class="pb-fixed-video">
+            <article class="pb-fixed-video pb-dec-video">
               <h3>Public Transit</h3>
-              <p>Bus frequency, transfers, safer stops, and practical ways to make London’s transit network easier to use. My first video for the campaign.</p>
-              <a class="watch-cta watch-instagram" href="https://www.instagram.com/p/DaY0s2gJnj0/" target="_blank" rel="noopener noreferrer">WATCH</a>
+              <p>Bus frequency, transfers, safer stops and ways to improve London’s transit network.</p>
+              <p class="pb-dec-credit">Filmed by Mikhail Kirs</p>
+              <div class="pb-dec-video-bottom">
+                <div class="pb-dec-video-metric">
+                  <strong>92.5K</strong>
+                  <span>Combined views</span>
+                  <small>Instagram 76.8K · TikTok 15.7K</small>
+                </div>
+                <button class="watch-cta pb-dec-watch-disabled" type="button" disabled aria-label="Watch Public Transit (currently unavailable)">WATCH</button>
+              </div>
             </article>
 
-            <article class="pb-fixed-video">
+            <article class="pb-fixed-video pb-dec-video">
               <h3>Supporting Local Business</h3>
-              <p>A campaign message about supporting local businesses - and the launch of the idea that later became Forest City Spotlight.</p>
-              <a class="watch-cta watch-instagram" href="https://www.instagram.com/p/Da33pq7pqfD/" target="_blank" rel="noopener noreferrer">WATCH</a>
+              <p>The campaign initiative that introduced Forest City Spotlight.</p>
+              <p class="pb-dec-credit">Filmed &amp; edited by Mikhail Kirs</p>
+              <div class="pb-dec-video-bottom">
+                <div class="pb-dec-video-metric">
+                  <strong>38.1K</strong>
+                  <span>Instagram views</span>
+                  
+                </div>
+                <button class="watch-cta pb-dec-watch-disabled" type="button" disabled aria-label="Watch Supporting Local Business (currently unavailable)">WATCH</button>
+              </div>
             </article>
 
-            <article class="pb-fixed-video">
+            <article class="pb-fixed-video pb-dec-video">
               <h3>Homelessness &amp; Housing Stability</h3>
-              <p>A four-minute social video on prevention, shelters, supportive housing, and pathways toward housing stability - a deliberately longer format that still reached a strong audience.</p>
-              <a class="watch-cta watch-instagram" href="https://www.instagram.com/p/Dbe30p5gih1/" target="_blank" rel="noopener noreferrer">WATCH</a>
+              <p>A longer social video exploring prevention, shelters and pathways toward housing stability.</p>
+              <p class="pb-dec-credit">Filmed &amp; edited by Mikhail Kirs</p>
+              <div class="pb-dec-video-bottom">
+                <div class="pb-dec-video-metric">
+                  <strong>75.2K</strong>
+                  <span>Combined views</span>
+                  <small>Instagram 16.3K · TikTok 58.9K</small>
+                </div>
+                <button class="watch-cta pb-dec-watch-disabled" type="button" disabled aria-label="Watch Homelessness &amp; Housing Stability (currently unavailable)">WATCH</button>
+              </div>
+            </article>
+
+            <article class="pb-fixed-video pb-dec-video">
+              <h3>Employment &amp; Job Opportunities</h3>
+              <p>Employment challenges, ghost job listings and the need for a more transparent hiring process.</p>
+              <p class="pb-dec-credit">Filmed &amp; edited by Mikhail Kirs</p>
+              <div class="pb-dec-video-bottom">
+                <div class="pb-dec-video-metric">
+                  <strong>62.2K</strong>
+                  <span>Combined views</span>
+                  <small>Instagram 29.1K · TikTok 33.1K</small>
+                </div>
+                <a class="watch-cta watch-instagram" href="https://www.instagram.com/reel/DcCpKdIg8IP/" target="_blank" rel="noopener noreferrer" aria-label="Watch Employment &amp; Job Opportunities on Instagram"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor" stroke="none"/></svg> WATCH</a>
+              </div>
+            </article>
+
+            <article class="pb-fixed-video pb-dec-video">
+              <h3>Election Eve: Keeping a Promise</h3>
+              <p>A personal campaign story about a promised haircut and planned hair donation.</p>
+              <p class="pb-dec-credit">Filmed by Mikhail Kirs</p>
+              <div class="pb-dec-video-bottom">
+                <div class="pb-dec-video-metric">
+                  <strong>105.2K</strong>
+                  <span>Instagram views</span>
+                  
+                </div>
+                <a class="watch-cta watch-instagram" href="https://www.instagram.com/reel/De7TIFGJHM1/" target="_blank" rel="noopener noreferrer" aria-label="Watch Election Eve: Keeping a Promise on Instagram"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor" stroke="none"/></svg> WATCH</a>
+              </div>
             </article>
           </div>
+          <p class="pb-dec-video-note">Approximate platform views from public snapshots, August to December 2026. Not unique viewers.</p>
         </div>
       </section>
     </div>
