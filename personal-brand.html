@@ -712,6 +712,14 @@
         white-space: nowrap !important; max-width: none !important;
       }
     }
+  
+    /* Redistribute the vertical whitespace without moving the selected videos. */
+    @media (min-width: 1051px) {
+      html body.personal-brand-page .pb-fixed-campaign-shell .pb-fixed-campaign {
+        position: relative;
+        top: 24px;
+      }
+    }
   </style>
 </head>
 <body class="personal-brand-page">
