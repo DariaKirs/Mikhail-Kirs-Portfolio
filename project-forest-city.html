@@ -691,42 +691,57 @@
       }
     }
   
-    /* December 2026: compact four-story cards, with separate platform links. */
-    .local-business-page .lb-forestly-link { color: var(--surface); text-decoration: underline; text-underline-offset: 4px; font-weight: 800; }
-    html body.local-business-page .lb-business-list-wrap .pb-fixed-videos { gap: 9px !important; grid-auto-rows: 1fr; }
-    html body.local-business-page .lb-business-card {
-      grid-template-columns: minmax(0,1fr) minmax(102px,auto) !important;
-      grid-template-areas: "title views" "copy views" "link link" !important;
-      column-gap: 12px !important; row-gap: 3px !important;
-      min-height: 0 !important; padding: 11px 15px !important;
+    /* December 2026: four compact cards; one Instagram link per story. */
+    html body.personal-brand-page.local-business-page .lb-forestly-link { color: var(--surface); text-decoration: underline; text-underline-offset: 4px; font-weight: 800; }
+    html body.personal-brand-page.local-business-page .lb-business-list-wrap .pb-fixed-videos { gap: 9px !important; grid-auto-rows: 1fr; }
+    html body.personal-brand-page.local-business-page .lb-business-list-wrap .lb-business-card {
+      display: grid !important;
+      grid-template-columns: minmax(0,1fr) minmax(116px,auto) !important;
+      grid-template-rows: auto auto auto !important;
+      grid-template-areas: "title views" "copy views" "breakdown link" !important;
+      column-gap: 12px !important; row-gap: 4px !important;
+      min-height: 0 !important; height: auto !important; padding: 11px 15px !important;
+      align-content: center !important;
     }
-    .local-business-page .lb-business-card:nth-child(4) h3,
-    .local-business-page .lb-business-card:nth-child(4) .lb-business-views strong { color: #976B32; }
-    .local-business-page .lb-business-card p { margin: 3px 0 0 !important; }
-    html body.local-business-page .lb-business-views { gap: 3px !important; justify-content: flex-start !important; }
-    .local-business-page .lb-business-views strong { font-size: clamp(1.5rem,2.1vw,2rem) !important; }
-    .local-business-page .lb-business-views span { font-size: .59rem !important; letter-spacing: .035em; white-space: nowrap; }
-    .lb-platform-links { grid-area: link; display: flex; justify-content: flex-end; flex-wrap: wrap; gap: 7px; align-self: end; }
-    html body.local-business-page .lb-business-card .lb-platform-links a.watch-cta {
-      display: inline-flex !important; position: static !important; grid-area: auto !important; align-items: center !important; justify-content: center !important;
-      width: auto !important; min-width: 0 !important; min-height: 0 !important; height: auto !important;
-      margin: 2px 0 0 !important; padding: 7px 10px !important; border-radius: 999px !important;
-      font-size: .71rem !important; line-height: 1.15 !important; letter-spacing: 0 !important; text-transform: none !important; white-space: nowrap; color: white !important;
-      gap: 5px; box-shadow: none !important;
+    html body.personal-brand-page.local-business-page .lb-business-card:nth-child(4) h3,
+    html body.personal-brand-page.local-business-page .lb-business-card:nth-child(4) .lb-business-views strong { color: #976B32; }
+    html body.personal-brand-page.local-business-page .lb-business-list-wrap .lb-business-card p { margin: 0 !important; font-size: .84rem !important; line-height: 1.35 !important; }
+    html body.personal-brand-page.local-business-page .lb-business-list-wrap .lb-business-views {
+      width: auto !important; min-width: 0 !important; gap: 3px !important; margin: 0 !important; padding: 0 !important;
+      align-items: flex-end !important; justify-content: flex-start !important; text-align: right !important;
     }
-    .lb-platform-links a span { font-size: inherit; font-weight: 700; }
-    html body.local-business-page .lb-platform-links a.lb-tiktok { background: #25282b !important; }
-    .local-business-page .lb-metrics-note { color: rgba(255,253,249,.85); font-size: .7rem; line-height: 1.35; margin: 8px 0 0; text-align: right; }
+    html body.personal-brand-page.local-business-page .lb-business-views strong { font-size: clamp(1.5rem,2.1vw,2rem) !important; }
+    html body.personal-brand-page.local-business-page .lb-business-views span { font-size: .59rem !important; letter-spacing: .035em; white-space: nowrap; }
+    html body.personal-brand-page.local-business-page .lb-platform-breakdown {
+      grid-area: breakdown; align-self: end; color: var(--muted); font-size: .72rem; font-weight: 650; line-height: 1.35;
+      padding-bottom: 3px;
+    }
+    html body.personal-brand-page.local-business-page .lb-business-list-wrap .lb-business-card a.watch-cta {
+      grid-area: link !important; display: inline-flex !important; position: static !important; align-items: center !important; justify-content: center !important;
+      justify-self: end !important; align-self: end !important; gap: 6px !important;
+      width: max-content !important; min-width: 88px !important; min-height: 32px !important; height: auto !important;
+      margin: 0 !important; padding: 7px 11px !important; border-radius: 999px !important;
+      font-size: .71rem !important; line-height: 1.1 !important; letter-spacing: .02em !important; text-transform: uppercase !important; white-space: nowrap; color: white !important;
+      box-shadow: 0 4px 0 rgba(193,53,132,.15) !important;
+    }
+    html body.personal-brand-page.local-business-page .lb-metrics-note { color: rgba(255,253,249,.85); font-size: .7rem; line-height: 1.3; margin: 7px 0 0; text-align: right; }
     @media (min-width: 1051px) {
-      html body.local-business-page .pb-fixed-campaign { grid-template-columns: minmax(0,1fr) minmax(390px,1fr) !important; gap: clamp(28px,3.4vw,48px) !important; }
+      html body.personal-brand-page.local-business-page .pb-fixed-campaign-shell .pb-fixed-campaign { grid-template-columns: minmax(0,1fr) minmax(390px,1fr) !important; gap: clamp(28px,3.4vw,48px) !important; min-height: 0 !important; align-items: center !important; }
+      html body.personal-brand-page.local-business-page .pb-fixed-campaign-shell { min-height: 0 !important; }
+      html body.personal-brand-page.local-business-page .pb-fixed-campaign .lb-business-list-wrap { width: 100% !important; max-width: none !important; margin: 0 !important; }
     }
     @media (max-width: 760px) {
-      html body.local-business-page .lb-business-card { grid-template-columns: minmax(0,1fr) auto !important; grid-template-areas: "title title" "copy copy" "views views" "link link" !important; padding: 14px !important; }
-      html body.local-business-page .lb-business-views { align-items: flex-start !important; margin-top: 6px !important; }
-      .lb-platform-links { justify-content: flex-start; }
-      .local-business-page .lb-metrics-note { text-align: left; }
+      html body.personal-brand-page.local-business-page .lb-business-list-wrap .lb-business-card { grid-template-columns: minmax(0,1fr) auto !important; grid-template-areas: "title views" "copy copy" "breakdown link" !important; padding: 13px !important; gap: 6px 10px !important; }
+      html body.personal-brand-page.local-business-page .lb-business-list-wrap .lb-business-card p { font-size: 14px !important; }
+      html body.personal-brand-page.local-business-page .lb-business-card h3 { font-size: 17px !important; }
+      html body.personal-brand-page.local-business-page .lb-business-views strong { font-size: 1.45rem !important; }
+      html body.personal-brand-page.local-business-page .lb-metrics-note { text-align: left; }
     }
-</style>
+    @media (max-width: 350px) {
+      html body.personal-brand-page.local-business-page .lb-business-list-wrap .lb-business-card { grid-template-areas: "title title" "copy copy" "views views" "breakdown link" !important; grid-template-rows: auto !important; }
+      html body.personal-brand-page.local-business-page .lb-business-list-wrap .lb-business-views { align-items: flex-start !important; text-align: left !important; }
+    }
+  </style>
 </head>
 <body class="personal-brand-page local-business-page">
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -823,10 +838,8 @@
                   <strong>34.4K</strong><span>Combined views</span>
                 </div>
                 <p>A family-run restaurant built around culture, community and authentic Mexican food in London.</p>
-                <div class="lb-platform-links">
-                  <a class="watch-cta watch-instagram" href="https://www.instagram.com/reel/DbWMRobJIxX/" target="_blank" rel="noopener noreferrer" aria-label="Watch Mexican House on Instagram, 22.2K recorded views">Instagram <span>22.2K</span></a>
-                  <a class="watch-cta lb-tiktok" href="https://vt.tiktok.com/ZSG2cT52R" target="_blank" rel="noopener noreferrer" aria-label="Watch Mexican House on TikTok, 12.2K recorded views">TikTok <span>12.2K</span></a>
-                </div>
+                <div class="lb-platform-breakdown">Instagram 22.2K <span aria-hidden="true">·</span> TikTok 12.2K</div>
+                <a class="watch-cta watch-instagram" href="https://www.instagram.com/reel/DbWMRobJIxX/" target="_blank" rel="noopener noreferrer" aria-label="Watch Mexican House on Instagram, 22.2K recorded views"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor" stroke="none"/></svg> WATCH</a>
               </article>
 
               <article class="pb-fixed-video lb-business-card">
@@ -835,10 +848,8 @@
                   <strong>23K</strong><span>Combined views</span>
                 </div>
                 <p>A London-based apparel brand founded by Drew Weir, with Mikhail also appearing as a clothing model.</p>
-                <div class="lb-platform-links">
-                  <a class="watch-cta watch-instagram" href="https://www.instagram.com/reel/DbrrLjggnv5/" target="_blank" rel="noopener noreferrer" aria-label="Watch GolfersAnonymous on Instagram, 11.2K recorded views">Instagram <span>11.2K</span></a>
-                  <a class="watch-cta lb-tiktok" href="https://vt.tiktok.com/ZSG2cw2mC" target="_blank" rel="noopener noreferrer" aria-label="Watch GolfersAnonymous on TikTok, 11.8K recorded views">TikTok <span>11.8K</span></a>
-                </div>
+                <div class="lb-platform-breakdown">Instagram 11.2K <span aria-hidden="true">·</span> TikTok 11.8K</div>
+                <a class="watch-cta watch-instagram" href="https://www.instagram.com/reel/DbrrLjggnv5/" target="_blank" rel="noopener noreferrer" aria-label="Watch GolfersAnonymous on Instagram, 11.2K recorded views"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor" stroke="none"/></svg> WATCH</a>
               </article>
 
               <article class="pb-fixed-video lb-business-card">
@@ -847,10 +858,8 @@
                   <strong>69.4K</strong><span>Combined views</span>
                 </div>
                 <p>A coffee and dessert destination inside Covent Garden Market, presented through its location and atmosphere.</p>
-                <div class="lb-platform-links">
-                  <a class="watch-cta watch-instagram" href="https://www.instagram.com/reel/DcM2Zi4pj-c/" target="_blank" rel="noopener noreferrer" aria-label="Watch Delights London on Instagram, 23.6K recorded views">Instagram <span>23.6K</span></a>
-                  <a class="watch-cta lb-tiktok" href="https://vt.tiktok.com/ZSG2cuEDy" target="_blank" rel="noopener noreferrer" aria-label="Watch Delights London on TikTok, 45.8K recorded views">TikTok <span>45.8K</span></a>
-                </div>
+                <div class="lb-platform-breakdown">Instagram 23.6K <span aria-hidden="true">·</span> TikTok 45.8K</div>
+                <a class="watch-cta watch-instagram" href="https://www.instagram.com/reel/DcM2Zi4pj-c/" target="_blank" rel="noopener noreferrer" aria-label="Watch Delights London on Instagram, 23.6K recorded views"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor" stroke="none"/></svg> WATCH</a>
               </article>
 
               <article class="pb-fixed-video lb-business-card">
@@ -859,10 +868,8 @@
                   <strong>40.5K</strong><span>Combined views</span>
                 </div>
                 <p>Classic arcade games, pinball and nostalgia in downtown London.</p>
-                <div class="lb-platform-links">
-                  <a class="watch-cta watch-instagram" href="https://www.instagram.com/reel/De7TIFGJHM1/" target="_blank" rel="noopener noreferrer" aria-label="Watch TILT Arcade Bar on Instagram, 19.4K recorded views">Instagram <span>19.4K</span></a>
-                  <a class="watch-cta lb-tiktok" href="https://vt.tiktok.com/ZSG2c3WQp" target="_blank" rel="noopener noreferrer" aria-label="Watch TILT Arcade Bar on TikTok, 21.1K recorded views">TikTok <span>21.1K</span></a>
-                </div>
+                <div class="lb-platform-breakdown">Instagram 19.4K <span aria-hidden="true">·</span> TikTok 21.1K</div>
+                <a class="watch-cta watch-instagram" href="https://www.instagram.com/reel/De7TIFGJHM1/" target="_blank" rel="noopener noreferrer" aria-label="Watch TILT Arcade Bar on Instagram, 19.4K recorded views"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor" stroke="none"/></svg> WATCH</a>
               </article>
             </div>
             <p class="lb-metrics-note">Approximate platform views from public snapshots, August to December 2026. Not unique viewers.</p>
